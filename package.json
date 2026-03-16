@@ -1,0 +1,13 @@
+{
+  "name": "email-verification-module",
+  "version": "1.0.0",
+  "description": "SMTP-based email verification module",
+  "main": "src/emailVerifier.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "jest --runInBand"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
